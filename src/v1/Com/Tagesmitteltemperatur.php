@@ -14,7 +14,7 @@ class Tagesmitteltemperatur
         readonly ?float $anteilB = null,
         readonly ?float $anteilC = null,
         readonly ?float $anteilD = null,
-        readonly ?string $begrenzungstemperatur = null,
+        readonly ?float $begrenzungstemperatur = null,
     ) {
     }
 }

@@ -15,6 +15,8 @@ class Geraeteeigenschaften
         readonly ?Geraetemerkmal $geraetemerkmal = null,
         readonly ?Volumenerfassung $volumenerfassung = null,
         readonly ?string $serialnummer = null,
+        /** @var string[] */
+        readonly array $serialnummern = [],
         readonly ?string $herstellungsdatum = null,
         readonly ?string $baujahr = null,
         readonly ?string $eichungBis = null,
