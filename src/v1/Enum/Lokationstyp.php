@@ -13,4 +13,6 @@ enum Lokationstyp: string
     case STEUERBARE_RESSOURCE = 'STEUERBARE_RESSOURCE';
     case TRANCHE = 'TRANCHE';
     case MABIS_ZAEHLPUNKT = 'MABIS_ZAEHLPUNKT';
+    case MARKTGEBIET = 'MARKTGEBIET';
+    case NKP = 'NKP';
 }

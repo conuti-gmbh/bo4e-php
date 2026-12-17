@@ -123,6 +123,9 @@ class Transaktionsdaten
         readonly ?string $listennummer = null,
         readonly ?string $profilbeschreibung = null,
         readonly ?DateTime $allokationslisteFertigstellungsdatum = null,
+        readonly ?string $clearingnummer = null,
+        readonly ?string $referenzNominierung = null,
+        readonly ?DateTime $bearbeitungszeitpunkt = null,
     ) {
     }
 }

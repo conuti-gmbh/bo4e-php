@@ -29,4 +29,6 @@ enum Mengeneinheit: string
     case KWT = 'KWT';
     case WATT_PRO_QUADRATMETER = 'WATT_PRO_QUADRATMETER';
     case METER_PRO_SEKUNDE = 'METER_PRO_SEKUNDE';
+    case KWH_H = 'KWH_H';
+    case KWH_D = 'KWH_D';
 }

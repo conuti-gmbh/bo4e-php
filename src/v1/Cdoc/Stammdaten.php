@@ -35,6 +35,8 @@ use Conuti\BO4E\v1\Bo\AdHocSteuerkanal;
 use Conuti\BO4E\v1\Bo\WerteNachTyp2;
 use Conuti\BO4E\v1\Bo\Verwendungszeitraum;
 use Conuti\BO4E\v1\Bo\Summenzeitreihe;
+use Conuti\BO4E\v1\Bo\Bilanzierungsmenge;
+use Conuti\BO4E\v1\Bo\Nominierung;
 
 class Stammdaten
 {
@@ -105,6 +107,10 @@ class Stammdaten
         readonly array $VERWENDUNGSZEITRAUM = [],
         /** @var Summenzeitreihe[] */
         readonly array $SUMMENZEITREIHE = [],
+        /** @var Bilanzierungsmenge[] */
+        readonly array $BILANZIERUNGSMENGE = [],
+        /** @var Nominierung[] */
+        readonly array $NOMINIERUNG = [],
     ) {
     }
 }
